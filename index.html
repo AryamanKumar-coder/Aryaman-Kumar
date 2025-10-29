@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>XQ Connect | Random Video Chat</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>XQ Connect</h1>
+    <p class="tagline">Meet random people — instantly (demo)</p>
+
+    <div class="video-container">
+      <video id="localVideo" autoplay muted></video>
+      <div class="partner-placeholder">
+        <p id="statusText">Waiting for a random user...</p>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button id="startBtn">🎥 Start Chat</button>
+      <button id="endBtn" disabled>❌ End Chat</button>
+    </div>
+
+    <footer>Created by XQ ⚡</footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
